@@ -57,11 +57,11 @@
           <AssociatedConnUserName />
           <FullPath>SQLQuery4- CREATE Schedule.sql</FullPath>
         </FileNode>
-        <FileNode Name="SQLQuery5-P_418_DDL_ALL_IN_ONE.sql">
+        <FileNode Name="SQLQuery5 - P_418_DDL_ALL_IN_ONE.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:UBIVALKA3000\SQLEXPRESS:True</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>UBIVALKA3000\SQLEXPRESS</AssociatedConnSrvName>
           <AssociatedConnUserName />
-          <FullPath>SQLQuery5-P_418_DDL_ALL_IN_ONE.sql</FullPath>
+          <FullPath>SQLQuery5 - P_418_DDL_ALL_IN_ONE.sql</FullPath>
         </FileNode>
       </Items>
     </LogicalFolder>
