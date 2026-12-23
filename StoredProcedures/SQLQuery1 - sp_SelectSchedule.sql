@@ -1,4 +1,4 @@
---SQLQuery1 - sp_SelectSchedule.sql
+--﻿--SQLQuery1 - sp_SelectSchedule.sql
 SET DATEFIRST 1;
 USE P_418_Import;
 GO	--Применить
