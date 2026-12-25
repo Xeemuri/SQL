@@ -45,6 +45,18 @@
           <AssociatedConnUserName />
           <FullPath>SQLQuery2 - sp_InsertSchedule.sql</FullPath>
         </FileNode>
+        <FileNode Name="SQLQuery7  - sp_InsertHolidays.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:UBIVALKA3000\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>UBIVALKA3000\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>SQLQuery7  - sp_InsertHolidays.sql</FullPath>
+        </FileNode>
+        <FileNode Name="SQLQuery7 - AddAllHolidaysFor.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:UBIVALKA3000\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>UBIVALKA3000\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>SQLQuery7 - AddAllHolidaysFor.sql</FullPath>
+        </FileNode>
       </Items>
     </LogicalFolder>
     <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">

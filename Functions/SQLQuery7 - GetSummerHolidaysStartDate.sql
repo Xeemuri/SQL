@@ -7,6 +7,6 @@ AS
 BEGIN
 	DECLARE @start_date		AS	DATE	=	DATEFROMPARTS(@year,07,31);
 	DECLARE @weekday		AS TINYINT	=	DATEPART(WEEKDAY, @start_date);
-	SET		@start_date		= DATEADD(DAY, 2-@weekday, @start_date);
+	SET		@start_date		= DATEADD(DAY, 1-@weekday, @start_date);
 	RETURN @start_date;
-END
+END 
